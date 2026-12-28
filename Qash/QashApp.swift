@@ -1,11 +1,5 @@
-//
-//  QashApp.swift
-//  Qash
-//
-//  Created by Arenz Pelaez on 18/12/26.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct QashApp: App {
@@ -13,5 +7,6 @@ struct QashApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Movimiento.self)   // crea la base de datos para Movimiento
     }
 }
